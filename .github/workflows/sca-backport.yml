@@ -28,7 +28,7 @@ permissions:
 
 jobs:
   backport:
-    uses: vitado/sca-backport-lab/.github/workflows/sca_backport.yml@363c7d6f6f02c20bdbeefcf008acf0c4b7d7d2d1
+    uses: vitado/sca-backport-lab/.github/workflows/sca_backport.yml@de1cdd04108565bc87bcd4c29b671a6423d23681
     with:
       lines: ${{ inputs.lines }}
       force: ${{ inputs.force || false }}
